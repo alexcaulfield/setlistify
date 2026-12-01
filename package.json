@@ -10,7 +10,7 @@
     "gen:types": "go run github.com/gzuidhof/tygo generate"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.66.0",
+    "@tanstack/react-query": "^5.108.4",
     "@tanstack/react-router": "^1.111.0",
     "lucide-react": "^0.475.0",
     "react": "^19.0.0",
