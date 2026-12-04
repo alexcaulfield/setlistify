@@ -10,29 +10,29 @@
     "gen:types": "go run github.com/gzuidhof/tygo generate"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.66.0",
+    "@tanstack/react-query": "^5.108.4",
     "@tanstack/react-router": "^1.111.0",
-    "lucide-react": "^0.475.0",
+    "lucide-react": "^1.83.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
     "@testing-library/dom": "^10.4.0",
-    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.2.0",
-    "@testing-library/user-event": "^14.6.1",
-    "@types/node": "^22.13.0",
-    "@types/react": "^19.0.0",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",
-    "jsdom": "^26.0.0",
+    "jsdom": "^31.0.1",
     "tailwindcss": "^4.0.0",
-    "typescript": "^5.7.3",
-    "vite": "^6.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
     "vitest": "^5.1.2"
   },
   "resolutions": {
-    "vite": "^6.1.0"
+    "vite": "^8.4.0"
   }
 }
