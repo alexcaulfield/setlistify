@@ -34,6 +34,8 @@ describe('UserMenuPopover', () => {
       </UserMenuPopover>,
     );
 
+    fireEvent.click(screen.getByRole('button', { name: /account menu/i }));
+
     const toggle = screen.getByRole('switch', { name: /dark mode/i });
     expect(toggle).toBeChecked();
   });
@@ -45,6 +47,8 @@ describe('UserMenuPopover', () => {
         <span>Alex</span>
       </UserMenuPopover>,
     );
+
+    fireEvent.click(screen.getByRole('button', { name: /account menu/i }));
 
     const toggle = screen.getByRole('switch', { name: /dark mode/i });
     expect(toggle).not.toBeChecked();

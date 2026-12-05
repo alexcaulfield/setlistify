@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import NavBar from './nav-bar';
 import type { SpotifyPrivateUser } from '../api/types.gen';
@@ -52,6 +52,8 @@ describe('NavBar', () => {
     const trigger = screen.getByRole('button', { name: /account menu/i });
     expect(trigger).toBeInTheDocument();
     expect(trigger).toHaveTextContent('Alex C');
+
+    fireEvent.click(trigger);
 
     const logoutButton = screen.getByRole('button', { name: /log out/i });
     logoutButton.click();
