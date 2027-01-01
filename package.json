@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.109.0",
-    "@tanstack/react-router": "^1.111.0",
+    "@tanstack/react-router": "^1.172.1",
     "lucide-react": "^1.96.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
